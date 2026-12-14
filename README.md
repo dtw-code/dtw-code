@@ -1,59 +1,55 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ghazanfar Ahmed</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>I enjoy engineering systems that don't just execute instructions, but reason, adapt, and automate.
-
-My interests span AI engineering, agentic workflows, mobile application development, and intelligent monitoring systems. I strive to build technology that solves meaningful real-world problems.</em>
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dtw-code"><img src="https://www.gitskins.com/api/section/stats?username=dtw-code&theme=github-dark&mode=dark" alt="dtw-code's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=dtw-code&theme=nightowl&hide_border=true&cache_seconds=86400" alt="dtw-code's GitHub Streak" width="49%" />
+  <img src="assets/header.svg" alt="Ghazanfar Ahmed: crafting apps and agents, one block at a time" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=dtw-code&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Pixel-art scene of a developer at a desk at night" width="100%" />
 </p>
+
+<img src="assets/sign-player.svg" alt="Player info" width="100%" />
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=dtw-code&theme=github-dark&mode=dark" alt="Ghazanfar Ali Ahmed's GitHub Trophies" />
+  <img src="assets/player.svg" alt="Ghazanfar Ahmed. B.Tech CSE at KIIT, class of 2028, CGPA 8.7. Previously Software Dev Intern at Frunest. Based in India." width="100%" />
 </p>
+
+> I build systems that survive failure: crash-safe write paths, versioned schema migrations and server-authoritative real-time multiplayer. Lately that means mobile apps and agent workflows where **every number is computed in code, not guessed by a model**.
+
+<img src="assets/sign-quests.svg" alt="Quest log" width="100%" />
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=dtw-code&theme=github-dark&mode=dark" alt="dtw-code's Activity Graph" />
+  <a href="https://github.com/dtw-code/FinanceManager"><img src="assets/quest-financemanager.svg" alt="FinanceManager: on-device personal finance for Android" width="49%" /></a>
+  <a href="https://github.com/dtw-code/holocron-forensics"><img src="assets/quest-holocron.svg" alt="HOLOCRON: Codeforces mistake forensics" width="49%" /></a>
+  <a href="https://github.com/dtw-code/Flagsmith"><img src="assets/quest-guardian.svg" alt="Experiment Guardian: A/B test verdicts and feature-flag cleanup" width="49%" /></a>
+  <a href="https://github.com/dtw-code/math_multiplayer_frontend"><img src="assets/quest-bundlediq.svg" alt="Bundled IQ: real-time 1v1 math races" width="49%" /></a>
+  <a href="https://github.com/dtw-code/gi_tract"><img src="assets/quest-gitract.svg" alt="GI Tract Detection: two-stage YOLOv8 for capsule endoscopy" width="49%" /></a>
+  <a href="https://dtw-code.github.io/projects.html"><img src="assets/quest-more.svg" alt="More quests on the portfolio" width="49%" /></a>
 </p>
 
-## 🛠️ Languages & Tools
+<img src="assets/sign-inventory.svg" alt="Inventory" width="100%" />
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="assets/inventory.svg" alt="Python, Java, C, Dart, JavaScript, SQL, Flutter, Node.js, Express, Socket.IO, Supabase, PostgreSQL, SQLite, Firebase, MongoDB, GCP, Git, pytest" width="100%" />
+</p>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+<img src="assets/sign-advancements.svg" alt="Advancements" width="100%" />
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="assets/advancements.svg" alt="Shipped a production Flutter app at Frunest. 572 tests in FinanceManager. 150+ DSA problems on NeetCode. Six hackathons. Three feature flags retired on a live project. Removed a paid Maps API." width="100%" />
+</p>
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+<img src="assets/sign-stats.svg" alt="World stats" width="100%" />
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=dtw-code&background=1B1B1F&border=4A4A52&stroke=4A4A52&ring=5D9B3A&fire=FFAA00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7CBD4F&sideLabels=C6C6C6&dates=8A8A8A&border_radius=0&cache_seconds=86400" alt="dtw-code's GitHub streak" />
+</p>
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <a href="https://dtw-code.github.io/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44" /></a>
+  <a href="https://www.linkedin.com/in/ghazanfar-ahmed"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44" /></a>
+  <a href="https://dtw-code.github.io/assets/docs/Ghazanfar_Ali_Ahmed_Resume.pdf"><img src="assets/btn-resume.svg" alt="Resume" height="44" /></a>
+  <a href="https://github.com/dtw-code?tab=repositories"><img src="assets/btn-repos.svg" alt="All repositories" height="44" /></a>
+</p>
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=dtw-code&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=dtw-code&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=dtw-code&theme=github-dark&mode=dark" />
-</picture>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Ghazanfar Ali Ahmed · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dtw-code">GitSkins</a></sub></p>
+<p align="center">
+  <img src="assets/footer.svg" alt="" width="100%" />
+</p>
