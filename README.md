@@ -1,9 +1,11 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ghazanfar Ali Ahmed</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ghazanfar Ahmed</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>I enjoy engineering systems that don't just execute instructions, but reason, adapt, and automate.
+
+My interests span AI engineering, agentic workflows, mobile application development, and intelligent monitoring systems. I strive to build technology that solves meaningful real-world problems.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
