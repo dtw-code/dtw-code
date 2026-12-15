@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 118" width="900" height="118">
+ <defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#223238" stroke-width="1"/></pattern><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3H4" stroke="#000" stroke-opacity=".16"/></pattern></defs>
+ <rect x=".5" y=".5" width="899" height="117" rx="5" fill="#101b20" stroke="#365057"/>
+ <rect x="1" y="1" width="898" height="116" rx="5" fill="url(#grid)" opacity=".6"/>
+ <rect x="1" y="1" width="898" height="116" rx="5" fill="url(#scan)"/>
+ <path d="M1 13V5Q1 1 5 1H16 M884 117H895Q899 117 899 113V105" fill="none" stroke="#abd4bf" stroke-width="2"/>
+ <text x="22" y="26" fill="#abd4bf" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="600">ENVIRONMENT / TOOLCHAIN</text><path d="M22 35H878" stroke="#31454b"/><text x="22" y="61" fill="#e2eae5" font-family="ui-monospace,Consolas,monospace" font-size="17" font-weight="400">Flutter   Dart   Python   Java   C   JavaScript   TypeScript</text><text x="22" y="90" fill="#aabbb9" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="400">SQLite   PostgreSQL   Supabase   Socket.IO   Git   pytest</text></svg>
